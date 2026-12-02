@@ -1,0 +1,33 @@
+{
+  "app_name": "TaskFlow Pro",
+  "tagline": "Manage your projects with clarity and speed.",
+  "login": "Sign In",
+  "register": "Create Account",
+  "logout": "Logout",
+  "email": "Email Address",
+  "password": "Password",
+  "name": "Full Name",
+  "no_account": "Don't have an account?",
+  "have_account": "Already have an account?",
+  "dashboard": "My Projects",
+  "new_project": "New Project",
+  "total_projects": "Total Projects",
+  "completed_tasks": "Completed Tasks",
+  "active_tasks": "Active Tasks",
+  "project_title": "Project Title",
+  "project_desc": "Description (optional)",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "open_board": "Open Board",
+  "progress": "Progress",
+  "tasks": "Tasks",
+  "no_projects": "No projects yet. Create your first project to get started!",
+  "errors": {
+    "MISSING_FIELDS": "Please fill in all required fields.",
+    "EMAIL_EXISTS": "This email is already registered.",
+    "INVALID_CREDENTIALS": "Invalid email or password.",
+    "SERVER_ERROR": "Something went wrong. Please try again."
+  }
+}
